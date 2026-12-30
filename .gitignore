@@ -1,0 +1,6 @@
+data/raw/*.fastq.gz
+data/raw/*.aria2
+data/ref/*.fasta
+work/
+.nextflow*
+results/bam/*.bam*
